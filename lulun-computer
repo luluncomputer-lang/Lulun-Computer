@@ -1,0 +1,30 @@
+lulun-computer/
+├── common/
+│   ├── config.php
+│   ├── header.php
+│   ├── sidebar.php
+│   └── bottom.php
+├── admin/
+│   ├── login.php
+│   ├── index.php
+│   ├── category.php
+│   ├── product.php
+│   ├── order.php
+│   ├── order_detail.php
+│   ├── user.php
+│   ├── setting.php
+│   └── common/
+├── assets/
+├── uploads/
+├── login.php
+├── index.php
+├── product.php
+├── product_detail.php
+├── cart.php
+├── checkout.php
+├── order.php
+├── profile.php
+├── install.php
+├── manifest.webmanifest
+├── service-worker.js
+└── README.md
